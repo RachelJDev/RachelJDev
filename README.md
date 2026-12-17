@@ -27,6 +27,10 @@ into reality through code.
 ## 🌐 My Portfolio
 [View my project](https://RachelJDev.github.io/Proyecto-HTML-Y-CCS/)
 
+### 🏨 Hospedaje Pareja Guanacaste
+Sistema web de reservaciones con ASP.NET Core MVC y C#: clientes, habitaciones, reservaciones y empleados, con validación de fechas para evitar reservas traslapadas.
+
+👉 [Ver proyecto](https://github.com/RachelJDev/HospedajeParejaGuanacaste)
 ---
 
 ## 📫 Let's Connect!
